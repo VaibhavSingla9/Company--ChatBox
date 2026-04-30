@@ -1,7 +1,10 @@
 import axios from "axios";
 
+// -------------
+const BACKEND_URL = "https://company-chatbox-backend.onrender.com";
 const API = axios.create({
-  baseURL: "/api", // Proxied to http://localhost:5000/api
+  // baseURL: "/api", // Proxied to http://localhost:5000/api
+  baseURL: `${BACKEND_URL}/api`,
 });
 
 // Upload Excel file
